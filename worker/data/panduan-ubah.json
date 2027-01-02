@@ -2598,32 +2598,37 @@
    "pada": "2027-01-02T10:38:28.848Z",
    "sebab": "ditulis",
    "diputus": "2027-01-02T11:07:32.285Z"
+  },
+  {
+   "id": "920686e5a5",
+   "kunci": [
+    "baris",
+    "Later zones and pets",
+    "Training and incubator"
+   ],
+   "bagian": "Later zones and pets",
+   "nama": "Training and incubator",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Sejak 25 Desember ada 2 level latihan baru, Planet Crusher dan Galaxy Breaker, dan incubator bisa sampai Level 46.",
+    "en": "Since 25 December there are 2 new training levels, Planet Crusher and Galaxy Breaker, and the incubator goes up to Level 46."
+   },
+   "kutipan": "- Added 2 new training levels and 1 new incubator level.",
+   "alasan": "Update 2 Januari menambah 2 level latihan dan 1 level incubator baru, jadi catatan latihan dan incubator perlu ditambah.",
+   "baru": {
+    "id": "Sejak 25 Desember ada 2 level latihan baru, Planet Crusher dan Galaxy Breaker, dan incubator bisa sampai Level 46. Sejak 2 Januari ada 2 level latihan baru lagi dan 1 level incubator baru.",
+    "en": "Since 25 December there are 2 new training levels, Planet Crusher and Galaxy Breaker, and the incubator goes up to Level 46. Since 2 January there are 2 more new training levels and 1 new incubator level."
+   },
+   "game": "chop-a-tree-and-grow-an-egg",
+   "pesan": "1588915681674399930",
+   "waktu": "2027-01-02T13:30:02.693Z",
+   "url": "https://discord.com/channels/1576877261209206834/1576877880351391764/1588912257260068973",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2027-01-02T14:08:23.985Z"
   }
  ],
  "dibaca": {
-  "1585628264234360934": "14718dae722d",
-  "1585633607408680971": "e7739e66ddca",
-  "1585631782206963848": "a67011e03493",
-  "1585633210539442210": "1c37baa5c8f9",
-  "1585635025561591929": "36b2e227eea6",
-  "1585636955373445185": "7c14619418b3",
-  "1585636996200665140": "9c052674ecae",
-  "1585643421220218065": "692e9a84ffc3",
-  "1585639342410567803": "bd0c15597c89",
-  "1585643432045576371": "0a1fe6df77c8",
-  "1585642778870808647": "0b67fa5bcee1",
-  "1585642655856205946": "5f4f696a0952",
-  "1585648413708390513": "16b221195c1d",
-  "1585648544805691617": "5fe1c9d3ee0b",
-  "1585648577022271630": "d37964b4dadf",
-  "1585648607753797643": "4fa9433a30b2",
-  "1585658503308042144": "88aaa1e5558b",
-  "1585657619987697745": "9f838c14c2f9",
-  "1585655461045342341": "7577011843fd",
-  "1585655374755659848": "aeb0d628f514",
-  "1585656579523477576": "a447ec7adf36",
-  "1585658251117072386": "b86158d79a9a",
-  "1585653329407639765": "0e05c050104e",
   "1585665854669255431": "05e4a9305fbe",
   "1585660470650605641": "518aeeecf3b9",
   "1585666591184392294": "0ac44a74f933",
@@ -3770,6 +3775,12 @@
   "1588895220496334972": "dccc567aa52a",
   "1588904871129241911": "423348c7c001",
   "1588900427083026621": "6496d3e8b648",
-  "1588904908441125008": "d3d874c7649a"
+  "1588904908441125008": "d3d874c7649a",
+  "1588911115826499618": "35e064a7ff21",
+  "1588904800446806062": "4ebbbe9161ab",
+  "1588915681674399930": "202728d14cff",
+  "1588915750431756298": "46270016c2e5",
+  "1588919874657799293": "cd47c5e6c66f",
+  "1588915801740546110": "02d1e2cf5f6b"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T13:52:04.731Z",
+ "updatedAt": "2027-01-02T14:07:58.767Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -80,6 +80,20 @@
    }
   ],
   "1-bow-forge": [
+   {
+    "id": "1588919970681662478",
+    "waktu": "2027-01-02T14:00:41.716Z",
+    "url": "https://www.roblox.com/events/1814904918547497560",
+    "jenis": "update",
+    "judul": {
+     "id": "Season 3: season pass, bow, pet, dan egg baru",
+     "en": "Season 3: new season pass, bows, pets and egg"
+    },
+    "isi": {
+     "id": "Season 3 membawa season pass, bow, gear, pet, dan egg baru. Frostfall berakhir begitu Season 3 mulai, jadi selesaikan pass dan tetaskan egg Frostfall terakhirmu sebelum itu.",
+     "en": "Season 3 brings a new season pass, bows, gear, pets and an egg. Frostfall ends the moment Season 3 begins, so finish your pass and hatch your last Frostfall eggs before then."
+    }
+   },
    {
     "id": "1587817574505582297",
     "waktu": "2026-12-30T13:00:09.986Z",
@@ -3349,6 +3363,24 @@
     }
    }
   ],
+  "car-dealership-tycoon": [
+   {
+    "id": "1588919907986169777",
+    "waktu": "2027-01-02T14:00:26.768Z",
+    "url": "https://www.roblox.com/events/7765234152124842649",
+    "jenis": "event",
+    "sampai": "2027-01-03",
+    "selesai": "2027-01-03T02:00:26.768Z",
+    "judul": {
+     "id": "2x Candy Cane: hadiah Candy Drop, Snowman, dan Frozen Lake naik",
+     "en": "2x Candy Cane: boosted Candy Drop, Snowman and Frozen Lake rewards"
+    },
+    "isi": {
+     "id": "Candy Drop jadi 20 Candy Canes per house, Common, Rare, dan Legendary Snowman memberi 20, 40, dan 100, dan hadiah Giant Snowman digandakan. Race Frozen Lake 1, 3, dan 5 lap memberi 100, 320, dan 600.",
+     "en": "Candy Drop gives 20 Candy Canes per house, Common, Rare and Legendary Snowman give 20, 40 and 100, and Giant Snowman rewards are doubled. Frozen Lake races of 1, 3 and 5 laps give 100, 320 and 600."
+    }
+   }
+  ],
   "car-duels": [
    {
     "id": "1585673632892932809",
@@ -3589,12 +3621,12 @@
    {
     "id": "1588915681674399930",
     "waktu": "2027-01-02T13:30:02.693Z",
-    "url": "https://discord.com/channels/1576877261209206834/1576877880351391764/1588912257260068973",
+    "url": "https://www.roblox.com/events/828854510605697671",
     "jenis": "update",
     "sampai": "2027-01-16",
     "judul": {
-     "id": "Eternal Dunes & New Year's Update",
-     "en": "Eternal Dunes & New Year's Update"
+     "id": "New Year's Update",
+     "en": "New Year's Update"
     },
     "isi": {
      "id": "Zona baru Eternal Dunes dan event New Year's Party yang berlangsung sampai 16 Januari.",
@@ -3603,23 +3635,21 @@
     "rincian": {
      "id": [
       "Eternal Dunes: Hourglass Fig, Hourglass Egg, 6 pet baru, 2 level latihan, 1 level incubator, dan koleksi Pet Index baru",
-      "New Year's Party (Part 1): Giant Rockets jatuh di 6 zona acak tiap 30 menit, dan Rocket Trees memberi Party Poppers",
-      "Mutation: Rocket (25x) dan Skyburst (100x)",
-      "New Year's Shop: pet, mount, axe, base skin, dan mutation Cupcakes eksklusif, plus hadiah milestone termasuk Cosmic Superstar Moose",
+      "New Year's Party (Part 1): Giant Rockets jatuh di 6 zona acak tiap 30 menit, dan Rocket Trees memberi Party Poppers; mutation Rocket (25x) dan Skyburst (100x)",
       "Mystery Balloons: Balloon Pump menggantikan Holiday Goblin, balon butuh 12 jam untuk mengembang termasuk saat offline, dengan 6 pet eksklusif",
       "Wishing Grove: questline permanen dengan mutation Starlit, Moonlit, Comet, dan Miracle; tiap wish kelima menjamin Comet Fruit atau lebih baik",
       "New Year's Wheel: mount Disco Ball dan Firework Chariot, Firework Chariot dijamin setelah 150 spin, spin gratis tiap jam",
+      "New Year's Egg: telur dengan 5 pet eksklusif",
       "Lainnya: Christmas Shop tersedia sampai 7 Januari dan sisa Chocolate otomatis jadi Cash"
      ],
      "en": [
-      "Eternal Dunes: the Hourglass Fig, Hourglass Egg, 6 new pets, 2 training levels, 1 incubator level and a new Pet Index collection",
-      "New Year's Party (Part 1): Giant Rockets crash into 6 random zones every 30 minutes, and chopping Rocket Trees gives Party Poppers",
-      "Mutations: Rocket (25x) and Skyburst (100x)",
-      "New Year's Shop: exclusive pets, mounts, an axe, a base skin and mutation Cupcakes, plus milestone rewards including the Cosmic Superstar Moose",
+      "Eternal Dunes: Hourglass Fig, Hourglass Egg, 6 new pets, 2 training levels, 1 incubator level and a new Pet Index collection",
+      "New Year's Party (Part 1): Giant Rockets fall in 6 random zones every 30 minutes, and Rocket Trees give Party Poppers; mutations Rocket (25x) and Skyburst (100x)",
       "Mystery Balloons: the Balloon Pump replaces the Holiday Goblin, balloons take 12 hours to inflate including while offline, with 6 exclusive pets",
-      "Wishing Grove: a permanent questline with the Starlit, Moonlit, Comet and Miracle mutations; every fifth wish guarantees a Comet Fruit or better",
-      "New Year's Wheel: Disco Ball and Firework Chariot mounts, Firework Chariot guaranteed after 150 spins, free spins every hour",
-      "Other: the Christmas Shop stays available until 7 January and leftover Chocolate converts into Cash automatically"
+      "Wishing Grove: a permanent questline with the Starlit, Moonlit, Comet and Miracle mutations; every 5th wish guarantees a Comet Fruit or better",
+      "New Year's Wheel: Disco Ball and Firework Chariot mounts, Firework Chariot guaranteed after 150 spins, with a free spin every hour",
+      "New Year's Egg: an egg with 5 exclusive pets",
+      "Other: the Christmas Shop is available until 7 January and leftover Chocolate automatically becomes Cash"
      ]
     },
     "besar": true
@@ -4659,6 +4689,20 @@
    }
   ],
   "destroy-planets-for-powers": [
+   {
+    "id": "1588919862170778144",
+    "waktu": "2027-01-02T14:00:15.845Z",
+    "url": "https://www.roblox.com/events/3346298947384771191",
+    "jenis": "update",
+    "judul": {
+     "id": "MUI GOKU + AA: fitur clan dan weapon baru",
+     "en": "MUI GOKU + AA: new clan feature and weapon"
+    },
+    "isi": {
+     "id": "Update besar ini membawa fitur clan baru, sejumlah fitur quality of life, weapon baru, dan konten baru.",
+     "en": "This huge update brings a new clan feature, quality of life features, a new weapon and new content."
+    }
+   },
    {
     "id": "1587470276831972469",
     "waktu": "2026-12-29T14:00:07.768Z",
@@ -16802,6 +16846,22 @@
   ],
   "the-morgue-shift": [
    {
+    "id": "1588913524355241731",
+    "waktu": "2027-01-02T13:35:04.792Z",
+    "url": "https://www.roblox.com/events/8927820798335517283",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "selesai": "2027-01-02T14:05:04.792Z",
+    "judul": {
+     "id": "MAROQ WAR dibuka: lawan MAROQ demi HELLFIRE CHAIN",
+     "en": "MAROQ WAR is open: face MAROQ for the HELLFIRE CHAIN"
+    },
+    "isi": {
+     "id": "Portal terbuka di 4th floor. Lewati trial dan kalahkan MAROQ untuk mendapat HELLFIRE CHAIN, yang bisa mengusir ghost dari jauh. Petarung teratas tiap trial mendapat Souls, dan pemenang mendapat title eksklusif.",
+     "en": "A portal has opened on the 4th floor. Survive the trials and defeat MAROQ to earn the HELLFIRE CHAIN, which banishes ghosts from a distance. Top fighters in every trial get Souls, and victors get an exclusive title."
+    }
+   },
+   {
     "id": "1588240322508170222",
     "waktu": "2026-12-31T17:00:00.964Z",
     "url": "https://www.roblox.com/events/720043231410258573",
@@ -17142,6 +17202,22 @@
    }
   ],
   "throw-an-egg-into-space": [
+   {
+    "id": "1588919874657799293",
+    "waktu": "2027-01-02T14:00:18.822Z",
+    "url": "https://www.roblox.com/events/8528671863858135663",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "selesai": "2027-01-02T15:00:18.822Z",
+    "judul": {
+     "id": "NEW YEAR ADMIN ABUSE",
+     "en": "NEW YEAR ADMIN ABUSE"
+    },
+    "isi": {
+     "id": "Admin Abuse pertama di 2027 dengan x10 LUCK dan hadiah gratis. Masuk ke game sebelum mulai dan tetap di game sampai selesai.",
+     "en": "The first Admin Abuse of 2027, with x10 LUCK and free gifts. Be in the game before it starts and stay until the end."
+    }
+   },
    {
     "id": "1586020932349823893",
     "waktu": "2026-12-25T14:00:57.116Z",
@@ -19743,40 +19819,6 @@
   }
  ],
  "dibaca": {
-  "1585628264234360934": "14718dae722d",
-  "1585628113798073233": "85dd9fac02e4",
-  "1585633210539442210": "1c37baa5c8f9",
-  "1585631782206963848": "a67011e03493",
-  "1585631864893214754": "e7739e66ddca",
-  "1585635025561591929": "36b2e227eea6",
-  "1585636955373445185": "7c14619418b3",
-  "1585636996200665140": "9c052674ecae",
-  "1585635668104200699": "79dfb2b8f123",
-  "1585639342410567803": "bd0c15597c89",
-  "1585643292837215739": "ba488d2dcacb",
-  "1585643294656898277": "4d571e90d378",
-  "1585643328849158517": "eb0f5d2225f5",
-  "1585643421220218065": "692e9a84ffc3",
-  "1585642655856205946": "5f4f696a0952",
-  "1585642778870808647": "0b67fa5bcee1",
-  "1585643432045576371": "ce43ff773419",
-  "1585648413708390513": "16b221195c1d",
-  "1585648544805691617": "5fe1c9d3ee0b",
-  "1585648577022271630": "d37964b4dadf",
-  "1585648607753797643": "4fa9433a30b2",
-  "1585653329407639765": "0e05c050104e",
-  "1585655461045342341": "7577011843fd",
-  "1585655374755659848": "aeb0d628f514",
-  "1585652954587903383": "b1a66d83d5d1",
-  "1585650820396053158": "e16d5fcce584",
-  "1585658413768781357": "404be292ef7a",
-  "1585658304921955561": "6e17cb7b3bbe",
-  "1585657163983424806": "5c280e2c8e34",
-  "1585658503308042144": "88aaa1e5558b",
-  "1585657619987697745": "9f838c14c2f9",
-  "1585658431023680315": "6001b833e708",
-  "1585656579523477576": "a447ec7adf36",
-  "1585658251117072386": "b86158d79a9a",
   "1585660470650605641": "518aeeecf3b9",
   "1585666591184392294": "0ac44a74f933",
   "1585670391349649551": "246ca5ef3f18",
@@ -20641,9 +20683,6 @@
   "1587032716921151509": "4f1597b9bc32",
   "1587041531100008531": "d194246d44ce",
   "1587041093986549831": "8d9574fa6f9d",
-  "1585657703882293350": "f4dd1e5ce035",
-  "1585633607408680971": "e7739e66ddca",
-  "1585643469064634481": "9c052674ecae",
   "1585670335964123269": "5fe1c9d3ee0b",
   "1585670336995786847": "d37964b4dadf",
   "1585670338895679554": "4fa9433a30b2",
@@ -20853,7 +20892,6 @@
   "1587453632440176825": "f16536aa34ec",
   "1587453632599556098": "5b4f5659b910",
   "1587453631806832863": "3bb76e6df876",
-  "1585647075847062161": "f219fc2ad7fe",
   "1587085299694819090": "827c7b7db42e",
   "1587454385665867859": "35cca648651e",
   "1587459093394890972": "35cca648651e",
@@ -21755,7 +21793,13 @@
   "1588911115826499618": "35e064a7ff21",
   "1588915750431756298": "46270016c2e5",
   "1588915681674399930": "202728d14cff",
-  "1588915801740546110": "02d1e2cf5f6b"
+  "1588915801740546110": "02d1e2cf5f6b",
+  "1588919862170778144": "36754a1c98ef",
+  "1588919907986169777": "eb70f96017da",
+  "1588913524355241731": "6a665a9058cf",
+  "1588919970681662478": "03fea0727a6b",
+  "1588919874657799293": "cd47c5e6c66f",
+  "1588904800446806062": "4ebbbe9161ab"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
