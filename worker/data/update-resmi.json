@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T13:32:19.537Z",
+ "updatedAt": "2027-01-02T13:52:04.731Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3586,6 +3586,44 @@
    }
   ],
   "chop-a-tree-and-grow-an-egg": [
+   {
+    "id": "1588915681674399930",
+    "waktu": "2027-01-02T13:30:02.693Z",
+    "url": "https://discord.com/channels/1576877261209206834/1576877880351391764/1588912257260068973",
+    "jenis": "update",
+    "sampai": "2027-01-16",
+    "judul": {
+     "id": "Eternal Dunes & New Year's Update",
+     "en": "Eternal Dunes & New Year's Update"
+    },
+    "isi": {
+     "id": "Zona baru Eternal Dunes dan event New Year's Party yang berlangsung sampai 16 Januari.",
+     "en": "A new zone, Eternal Dunes, and the New Year's Party event, which runs until 16 January."
+    },
+    "rincian": {
+     "id": [
+      "Eternal Dunes: Hourglass Fig, Hourglass Egg, 6 pet baru, 2 level latihan, 1 level incubator, dan koleksi Pet Index baru",
+      "New Year's Party (Part 1): Giant Rockets jatuh di 6 zona acak tiap 30 menit, dan Rocket Trees memberi Party Poppers",
+      "Mutation: Rocket (25x) dan Skyburst (100x)",
+      "New Year's Shop: pet, mount, axe, base skin, dan mutation Cupcakes eksklusif, plus hadiah milestone termasuk Cosmic Superstar Moose",
+      "Mystery Balloons: Balloon Pump menggantikan Holiday Goblin, balon butuh 12 jam untuk mengembang termasuk saat offline, dengan 6 pet eksklusif",
+      "Wishing Grove: questline permanen dengan mutation Starlit, Moonlit, Comet, dan Miracle; tiap wish kelima menjamin Comet Fruit atau lebih baik",
+      "New Year's Wheel: mount Disco Ball dan Firework Chariot, Firework Chariot dijamin setelah 150 spin, spin gratis tiap jam",
+      "Lainnya: Christmas Shop tersedia sampai 7 Januari dan sisa Chocolate otomatis jadi Cash"
+     ],
+     "en": [
+      "Eternal Dunes: the Hourglass Fig, Hourglass Egg, 6 new pets, 2 training levels, 1 incubator level and a new Pet Index collection",
+      "New Year's Party (Part 1): Giant Rockets crash into 6 random zones every 30 minutes, and chopping Rocket Trees gives Party Poppers",
+      "Mutations: Rocket (25x) and Skyburst (100x)",
+      "New Year's Shop: exclusive pets, mounts, an axe, a base skin and mutation Cupcakes, plus milestone rewards including the Cosmic Superstar Moose",
+      "Mystery Balloons: the Balloon Pump replaces the Holiday Goblin, balloons take 12 hours to inflate including while offline, with 6 exclusive pets",
+      "Wishing Grove: a permanent questline with the Starlit, Moonlit, Comet and Miracle mutations; every fifth wish guarantees a Comet Fruit or better",
+      "New Year's Wheel: Disco Ball and Firework Chariot mounts, Firework Chariot guaranteed after 150 spins, free spins every hour",
+      "Other: the Christmas Shop stays available until 7 January and leftover Chocolate converts into Cash automatically"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1586017828580888658",
     "waktu": "2026-12-25T13:45:14.452Z",
@@ -13955,6 +13993,38 @@
   ],
   "roll-for-cars": [
    {
+    "id": "1588915750431756298",
+    "waktu": "2027-01-02T13:33:31.244Z",
+    "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1588913131986493460",
+    "jenis": "jadwal",
+    "judul": {
+     "id": "Update 2.9.8: Community Requests & QoL 2",
+     "en": "Update 2.9.8: Community Requests & QoL 2"
+    },
+    "isi": {
+     "id": "Dijadwalkan rilis 2 Januari 2027 pukul 16:33 UTC. Game akan mendukung 5 bahasa baru, dan Parking mendapat Sell All serta pengurutan yang lebih baik.",
+     "en": "Scheduled to release on 2 January 2027 at 16:33 UTC. The game will support 5 new languages, and Parking gets Sell All and improved sorting."
+    },
+    "rincian": {
+     "id": [
+      "Bahasa: Español, Português, Русский, Bahasa Indonesia, dan ไทย, mengikuti bahasa akun Roblox. Nama mobil dan rarity tetap dalam bahasa Inggris",
+      "Sell All: jual beberapa mobil yang diparkir sekaligus. Mobil Legendary, Mythic, Limited, modified, locked, dan podium otomatis dilindungi",
+      "Sorting: mobil dengan pendapatan tertinggi diprioritaskan di podium",
+      "Pindah mobil: seret mobil ke nomor lantai untuk memindahkannya ke sana",
+      "Event Rewards: 30 menit pendapatan Cash untuk tiap event baru kalau notifikasi diaktifkan",
+      "Perbaikan: mobil tidak lagi tumpang tindih atau berkedip saat diurutkan atau pindah lantai, salah jual mobil, badge NEW yang muncul tiap masuk game, dan terjemahan otomatis nama mobil dan nama pemain"
+     ],
+     "en": [
+      "Languages: Español, Português, Русский, Bahasa Indonesia and ไทย, following your Roblox account language. Car names and rarities stay in English",
+      "Sell All: sell multiple parked cars at once. Legendary, Mythic, Limited, modified, locked and podium cars are automatically protected",
+      "Sorting: your highest-earning cars take priority on podiums",
+      "Moving cars: drag a car onto a floor number to move it there",
+      "Event Rewards: 30 minutes of Cash income for each new event when you enable notifications",
+      "Fixes: cars no longer overlap or flicker when sorting or switching floors, selling the wrong car, the NEW badge showing on every join, and automatic translation of car names and player nicknames"
+     ]
+    }
+   },
+   {
     "id": "1587908594890711194",
     "waktu": "2026-12-30T18:59:01.938Z",
     "url": "https://www.roblox.com/events/3822525234496537139",
@@ -21682,7 +21752,10 @@
   "1588904879715051586": "92be5c8c9ab9",
   "1588904696217737902": "2f3f1c057c39",
   "1588904908441125008": "d3d874c7649a",
-  "1588911115826499618": "35e064a7ff21"
+  "1588911115826499618": "35e064a7ff21",
+  "1588915750431756298": "46270016c2e5",
+  "1588915681674399930": "202728d14cff",
+  "1588915801740546110": "02d1e2cf5f6b"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
