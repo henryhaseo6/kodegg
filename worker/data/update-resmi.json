@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T14:18:51.848Z",
+ "updatedAt": "2027-01-02T14:22:07.590Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -15063,6 +15063,44 @@
   ],
   "snipe-for-animals": [
    {
+    "id": "1588924236003549247",
+    "waktu": "2027-01-02T14:11:05.871Z",
+    "url": "https://discord.com/channels/1573670144268574863/1573674628704894986/1588922588577406986",
+    "jenis": "update",
+    "sampai": "2027-01-16",
+    "judul": {
+     "id": "THE TIMELESS UPDATE",
+     "en": "THE TIMELESS UPDATE"
+    },
+    "isi": {
+     "id": "Ada Timeless Dungeon dengan boss OLD YEAR, Clock Eggs, stage baru Dusk & Dawn, dan New Year Egg yang pergi 16 Januari 2027 pukul 13:00 UTC.",
+     "en": "Adds the Timeless Dungeon with the OLD YEAR boss, Clock Eggs, the new Dusk & Dawn stage, and the New Year Egg, which leaves on 16 January 2027 at 13:00 UTC."
+    },
+    "rincian": {
+     "id": [
+      "Timeless Dungeon: snipe Gilded Fang di Ocean untuk dapat key, lalu tembak clock gate untuk masuk dan kalahkan boss OLD YEAR. Gilded Fang muncul sekitar tiap 30 menit",
+      "Clock Eggs: menangkan 3 Clock Eggs, atau 4 kalau tidak mati di boss fight, berisi 6 hewan baru termasuk Paradox",
+      "Timeless Mutation: tiap kemenangan punya 50% peluang mengubah hewan jadi TIMELESS (9x Money)",
+      "Dusk & Dawn: stage baru dengan 12 hewan baru, hewan Mystery baru, gun Dawnbreaker, dan 2 training dummy baru",
+      "New Year Egg: 6 hewan eksklusif dengan efek firework masing-masing, termasuk Firework Kirin, pergi 16 Januari 2027 pukul 13:00 UTC",
+      "Midnight Monarch: hewan terbatas, hanya 2.500 tersedia, dan gun skin Legendary Timebreaker",
+      "VIP: token harian, VIP shop, 2x offline earnings, dan Velvet Lion",
+      "Golden Chest: sudah hilang, Goblin Gold Mine tetap ada"
+     ],
+     "en": [
+      "Timeless Dungeon: snipe the Gilded Fang in Ocean to get a key, then shoot a clock gate to enter and defeat the OLD YEAR boss. The Gilded Fang appears about every 30 minutes",
+      "Clock Eggs: win 3 Clock Eggs, or 4 if you never die in the boss fight, with 6 new animals including Paradox",
+      "Timeless Mutation: every win gives a 50% chance to turn an animal TIMELESS (9x Money)",
+      "Dusk & Dawn: a new stage with 12 new animals, a new Mystery animal, the Dawnbreaker gun, and 2 new training dummies",
+      "New Year Egg: 6 exclusive animals, each with its own firework effect, including the Firework Kirin, leaves on 16 January 2027 at 13:00 UTC",
+      "Midnight Monarch: a limited animal, only 2,500 available, and the Legendary gun skin Timebreaker",
+      "VIP: daily tokens, a VIP shop, 2x offline earnings, and the Velvet Lion",
+      "Golden Chest: gone, but the Goblin Gold Mine stays"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1588245244154089634",
     "waktu": "2026-12-31T16:33:55.841Z",
     "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1588233757905789138",
@@ -21823,7 +21861,9 @@
   "1588922456196915252": "9fb8721c3189",
   "1588922523247186076": "14b54fe884aa",
   "1588922557296957386": "e4ac7e437a57",
-  "1588921961613273862": "5d2e9370d3da"
+  "1588921961613273862": "5d2e9370d3da",
+  "1588923388137701407": "02d1e2cf5f6b",
+  "1588924236003549247": "c3eadb32b6f7"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
