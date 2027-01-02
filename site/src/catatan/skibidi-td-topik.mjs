@@ -1,10 +1,12 @@
-// Halaman topik Skibidi Tower Defense: trait, Watchman of Doom (Doomsday dan crafting), serta trading. Pemula dan unit ada di skibidi-td-topik-2.mjs.
-// Bahan: pengumuman resmi (#announcements, #update-log, #sub-news, #faq), jawaban dan screenshot pemain di #general-chat Discord resminya (30 dan 31 Des 2026),
-// data publik Roblox, dan wiki pemain (Fandom, lewat api.php). Tabel trait di wiki itu bertanggal 5 April 2025; hanya Grandmaster yang dicocokkan dengan layar Desember 2026.
-// Baris bertanda "UBAH:" memuat hal yang bisa berubah karena update Tahun Baru atau penyeimbangan ulang; cek lagi setiap ada update.
-// Belum diketahui, jadi tidak ditulis atau ditulis sebagai belum diketahui: isi persis misi Doomsday, resep lengkap Juggernaut, peluang Doom Crate, dan tanggal akhir Doomsday serta event Natal.
+// Halaman topik Skibidi Tower Defense: trait, Watchman of Doom (Doomsday dan crafting), serta trading, ditambah daftar semua halaman topiknya.
+// Pemula dan unit ada di skibidi-td-topik-2.mjs, event Tahun Baru di skibidi-td-topik-3.mjs.
+// Bahan: pengumuman resmi (#announcements, #update-log, #sub-news, #faq), jawaban dan screenshot pemain di #general-chat Discord resminya (30 Des 2026 sampai 2 Jan 2027),
+// data publik Roblox, dan wiki pemain (Fandom, lewat api.php). Tabel trait di wiki itu bertanggal 5 April 2025; Grandmaster, Master, dan Super Payday cocok dengan layar di dalam game.
+// Belum diketahui, jadi ditulis sebagai belum diketahui: isi persis misi Doomsday, resep key, dan tanggal akhir Doomsday. Developer (1 Jan 2027): Doomsday tidak berakhir
+// di update ini, jadi bagiannya belum diberi `selesai`. Begitu tanggalnya diumumkan, isi `selesai` di halaman Watchman of Doom.
 // Sengaja TIDAK ditulis: harga Robux, angka nilai trading, situs value list, macro, akun kedua. Tak ada yang diuji di dalam game.
-import { beginner, g, gambarTopik, units } from "./skibidi-td-topik-2.mjs";
+import { beginner, g, gambarTopik, ik, units } from "./skibidi-td-topik-2.mjs";
+import { tahunBaru } from "./skibidi-td-topik-3.mjs";
 export { g, gambarTopik };
 const n = (id, en) => ({ id, en });
 const G = "/assets/catatan/skibidi-tower-defense";
@@ -16,8 +18,8 @@ const halaman = (slug, nama, bagian, kelas) => ({
 const traits = {
   judul: n("Semua trait dan cara memilihnya", "Every trait and how to choose"),
   ket: n(
-    "Layar Grandmaster dari Desember 2026. Trait lain dari wiki pemain (April 2025), jadi cocokkan dengan tombol Trait Chances di game.",
-    "The Grandmaster screen is from December 2026. The others come from the player wiki (April 2025), so check them against Trait Chances.",
+    "Grandmaster, Master, dan Super Payday dicocokkan dengan layar di dalam game. Sisanya dari wiki pemain (April 2025), jadi cek Trait Chances.",
+    "Grandmaster, Master and Super Payday were checked against in-game screens. The rest is from the player wiki (April 2025), so check Trait Chances.",
   ),
   baris: [
     { nama: n("Cara roll trait", "How to roll a trait"),
@@ -39,15 +41,15 @@ const traits = {
       id: "Target paling masuk akal untuk unit damage pertama: damage dan kecepatan masing-masing naik 75%, dan peluangnya 2,86%.",
       en: "The most sensible goal for your first damage unit: damage and speed each go up by 75%, and the chance is 2.86%.",
       butir: {
-        id: ["Biaya unit naik 100%. Frozen Cameraman dari $1.500 menjadi $3.000.", "Range tidak bertambah. Pasang unitnya lebih dekat ke jalur."],
-        en: ["The unit costs 100% more. Frozen Cameraman goes from $1,500 to $3,000.", "Range does not grow. Place the unit closer to the path."],
+        id: ["Biaya unit naik 100%, jadi unit seharga $1.000 menjadi $2.000.", "Range tidak bertambah. Pasang unitnya lebih dekat ke jalur."],
+        en: ["The unit costs 100% more, so a $1,000 unit becomes $2,000.", "Range does not grow. Place the unit closer to the path."],
       } },
     { nama: "Master",
-      id: "Damage naik 50%, cooldown turun 50%, dan range naik 25%, tanpa menaikkan biaya unit. Peluangnya 0,08%.",
-      en: "Damage goes up by 50%, cooldown drops by 50% and range grows by 25%, without raising the unit's cost. The chance is 0.08%.",
+      id: "Damage naik 50%, serangan 50% lebih cepat, dan range naik 25%, tanpa menaikkan biaya unit. Peluangnya 0,08%.",
+      en: "Damage goes up by 50%, attacks are 50% faster and range grows by 25%, without raising the unit's cost. The chance is 0.08%.",
       butir: {
-        id: ["Paling berguna di unit yang harus terpasang di awal, saat uang masih sedikit.", "Juga cocok untuk unit yang kamu pasang dalam jumlah banyak, seperti 2025 Firework Master Cameraman."],
-        en: ["Most useful on a unit that has to go down early, while money is short.", "It also suits units you place in large numbers, such as 2025 Firework Master Cameraman."],
+        id: ["Paling berguna di unit yang harus terpasang di awal, saat uang masih sedikit.", "Juga cocok untuk unit yang kamu pasang beberapa kali, karena biaya tiap unit tidak naik."],
+        en: ["Most useful on a unit that has to go down early, while money is short.", "It also suits units you place several times, because the cost of each one stays the same."],
       } },
     { nama: "Grandmaster",
       id: "Trait terkuat: damage naik 100%, serangan 100% lebih cepat, dan range naik 50%. Dari angka itu, DPS-nya menjadi sekitar 4 kali lipat.",
@@ -64,8 +66,8 @@ const traits = {
         en: ["For Prime III: the damage bonus is bigger and it is much easier to get.", "For Master: it adds range and the unit's cost stays the same. In modes with little starting money, you notice that.", "If Master shows up while you are chasing Prime III, keep it."],
       } },
     { nama: "Bargain III",
-      id: "Trait terbaik untuk unit farm: biayanya turun 50%, damage-nya turun 15%. Farm tidak butuh damage, jadi kamu hampir tidak kehilangan apa-apa. Peluangnya 2,86%.",
-      en: "The best trait for a farm unit: it costs 50% less and deals 15% less damage. Farms don't need damage, so you lose almost nothing. The chance is 2.86%." },
+      id: "Trait terbaik untuk unit farm: biayanya turun 50%, damage-nya turun 15%. Farm tidak butuh damage, jadi kamu hampir tidak kehilangan apa-apa. Chief Scientist Cameraman misalnya turun dari $750 ke $375. Peluangnya 2,86%.",
+      en: "The best trait for a farm unit: it costs 50% less and deals 15% less damage. Farms don't need damage, so you lose almost nothing. Chief Scientist Cameraman, for example, drops from $750 to $375. The chance is 2.86%." },
     { nama: n("Payday dan Super Payday", "Payday and Super Payday"),
       id: "Musuh yang dikalahkan unit ini memberi uang 2 kali lipat dengan Payday (1,58%) dan 4 kali lipat dengan Super Payday (0,08%). Taruh di unit yang menyerang cepat dan berdiri di awal jalur, supaya banyak musuh jatuh di tangannya.",
       en: "Enemies this unit defeats pay 2 times the money with Payday (1.58%) and 4 times with Super Payday (0.08%). Put it on a fast attacker near the start of the path, so that many enemies fall to it." },
@@ -83,7 +85,6 @@ const traits = {
         id: ["Tingkat I: Strength 15% damage, Speed 15% lebih cepat, Critical 5% peluang 2x damage.", "Tingkat II: Strength 30% damage, Speed 30% lebih cepat, Critical 20% peluang 2x damage."],
         en: ["Tier I: Strength 15% damage, Speed 15% faster, Critical a 5% chance of 2x damage.", "Tier II: Strength 30% damage, Speed 30% faster, Critical a 20% chance of 2x damage."],
       } },
-    // UBAH: seorang pemain (30 Des) menulis Sniper sudah dilemahkan; angka barunya belum ada.
     { nama: "Sniper",
       id: "Range unit menjadi 2 kali lipat, dengan peluang 0,08% menurut wiki tahun 2025. Seorang pemain bilang peluang dan efeknya sudah diturunkan sejak itu, jadi cek Trait Chances. Damage-nya tidak naik: pemain yang memakai Sniper di unit damage utamanya kalah di Doomsday.",
       en: "The unit's range becomes 2 times as long, with a 0.08% chance according to the 2025 wiki. One player says both the odds and the effect have been lowered since, so check Trait Chances. It adds no damage: a player with Sniper on the main damage unit lost in Doomsday." },
@@ -105,54 +106,76 @@ const traits = {
       id: "Itu normal. Tooltip menampilkan stat dasar tanpa trait. Untuk melihat efeknya, pasang unit di pertandingan dan klik unitnya. Pengaruh trait terlihat di kartu itu.",
       en: "That is normal. The tooltip shows the base stats without the trait. To see the effect, place the unit in a match and click it. The card there includes the trait." },
     { nama: n("Apakah 2x Luck bekerja?", "Does 2x Luck work?"),
-      id: "Beberapa pemain ragu. Yang satu butuh lebih dari 5.000 roll dengan 2x luck untuk satu Grandmaster, yang lain bilang angka peluangnya tidak berubah. Itu belum membuktikan apa-apa: walau peluangnya dua kali lipat, sekitar 1 dari 7 pemain masih gagal sesudah roll sebanyak itu, menurut hitungan kami.",
-      en: "Some players doubt it. One needed more than 5,000 rolls with 2x luck for a Grandmaster, another says the shown odds don't change. That proves nothing yet: even with doubled odds, about 1 in 7 players would still miss after that many rolls, by our calculation." },
+      id: "Ya, di layarnya peluang trait langka memang dua kali lipat. Selama tulisan \"2x Luck Active\" muncul, Grandmaster tertulis 0,04%, bukan 0,02%.",
+      en: "Yes, the screen shows doubled odds for the rare traits. While it says \"2x Luck Active\", Grandmaster is listed at 0.04% instead of 0.02%.",
+      butir: {
+        id: ["Master dan Super Payday tertulis 0,15% selama 2x Luck aktif.", "Rata-rata untuk Grandmaster tetap sekitar 2.500 roll, atau 125.000 gem. Itu hitungan kami.", "Walau begitu, sekitar 1 dari 7 pemain masih belum mendapatkannya sesudah 5.000 roll. Nasib sial yang panjang tidak membuktikan bahwa luck-nya rusak."],
+        en: ["Master and Super Payday are listed at 0.15% while 2x Luck is active.", "The average for Grandmaster is still about 2,500 rolls, or 125,000 gems. That is our own calculation.", "Even so, about 1 in 7 players would still not have it after 5,000 rolls. A long unlucky streak does not prove the luck is broken."],
+      },
+      foto: [g("trait-2x", "Dengan 2x Luck aktif, Grandmaster tertulis 0,04%", "With 2x Luck active, Grandmaster is listed at 0.04%")] },
   ],
 };
 
-// UBAH: seluruh bagian ini bergantung pada event Doomsday. Kalau event-nya ditutup, ubah judul, langkah membuka, dan bagian waktu.
 const watchman = {
   judul: n("Membuka Doomsday dan membuat Watchman of Doom", "Unlocking Doomsday and crafting Watchman of Doom"),
   ket: n(
-    "Resep dari layar di dalam game, 30 dan 31 Desember 2026. Waktu, jumlah kemenangan, dan saran tim dari pemain.",
-    "The recipe is from in-game screens, 30 and 31 December 2026. Times, win counts and team tips come from players.",
+    "Resep, hadiah, dan peluang dari layar di dalam game, sampai 2 Januari 2027. Waktu dan saran tim dari pemain.",
+    "Recipes, rewards and odds are from in-game screens, up to 2 January 2027. Times and team tips come from players.",
   ),
   baris: [
     { nama: n("Sampai kapan bisa dibuat?", "How long can you still craft him?"),
-      id: "Tanggal akhirnya belum diumumkan per 31 Desember. Staf menulis bahwa Doomsday tidak berakhir karena event Natal, dan bahwa penutupannya kemungkinan diumumkan lebih dulu. Tidak ada pula pernyataan resmi bahwa crafting-nya tetap ada sesudah event. Kalau bahanmu hampir lengkap, selesaikan secepatnya.",
-      en: "No end date had been announced as of 31 December. Staff wrote that Doomsday would not end because of the Christmas event, and that its end will likely be announced beforehand. Nor is there an official word that crafting stays after the event. If your materials are almost complete, finish as soon as you can." },
+      id: "Tanggal pastinya belum diumumkan. Pada 1 Januari developer menulis bahwa Doomsday tidak berakhir di update itu dan rinciannya menyusul. Tapi jendela event-nya punya hitung mundur yang habis sekitar 3 Januari sore UTC. Bermainlah seolah itu batas akhirnya.",
+      en: "There is no announced date yet. On 1 January the developer wrote that Doomsday would not end with that update and that details would follow. But the event window has a countdown that runs out around the afternoon of 3 January UTC. Play as if that were the deadline.",
+      butir: {
+        id: ["Pemain berbeda pendapat. Sebagian bilang hanya pass dan crate yang pergi, sementara map dan resepnya tetap ada. Yang lain bilang semuanya berakhir.", "Ambil dulu semua hadiah pass dan pakai semua key sebelum hitung mundurnya habis.", "Kalau bahannya hampir lengkap, selesaikan dulu sebelum event Tahun Baru. Event itu baru berakhir 8 Januari."],
+        en: ["Players disagree. Some say only the pass and the crate leave, while the map and the recipe stay. Others say everything ends.", "Claim every pass reward and spend every key before the countdown runs out.", "If your materials are almost complete, finish them before the New Year event. That one runs until 8 January."],
+      },
+      foto: [g("doomsday-window", "Hitung mundur di bawah judul DOOMSDAY, dan keempat tab-nya", "The countdown below the DOOMSDAY title, and the four tabs")] },
     { nama: n("1. Buka Doomsday lewat misinya", "1. Unlock Doomsday through its missions"), kelas: "beginner",
       id: "Datangi peti DOOMSDAY di lobby, di sebelah papan Top 50 Wins. Map-nya baru terbuka sesudah misi di sana selesai.",
       en: "Go to the DOOMSDAY chest in the lobby, next to the Top 50 Wins board. The map only opens after you finish the missions there.",
       langkah: {
-        id: ["Baca misinya di tab Missions. Kalau bingung harus main mode apa, jawabannya tertulis di sana.", "Menangkan Endurance di Hard. Seorang pemain menyebut ini syarat misi pertama.", "Salah satu misi meminta sebuah map Resistance. Pemain yang mengerjakannya menyebut map yang di tengah.", "Bawa teman kalau misinya terlalu berat."],
-        en: ["Read the missions in the Missions tab. If you don't know which mode to play, the answer is written there.", "Win Endurance on Hard. One player names this as what the first mission needs.", "One of the missions asks for a Resistance map. A player working on it describes it as the one in the middle.", "Bring friends if a mission is too hard."],
+        id: ["Baca misinya di tab Missions. Kalau bingung harus main mode apa, jawabannya tertulis di sana.", "Menangkan Endurance di Hard. Seorang pemain menyebut ini syarat misi pertama.", "Salah satu misi meminta sebuah map Resistance. Pemain yang mengerjakannya menyebut map yang di tengah.", "Seluruhnya ada 3 misi, kata dua pemain. Bawa teman kalau terlalu berat."],
+        en: ["Read the missions in the Missions tab. If you don't know which mode to play, the answer is written there.", "Win Endurance on Hard. One player names this as what the first mission needs.", "One of the missions asks for a Resistance map. A player working on it describes it as the one in the middle.", "There are 3 missions in all, two players say. Bring friends if one is too hard."],
       },
       foto: [g("event-area", "Area DOOMSDAY di lobby, dari gambar resmi", "The DOOMSDAY area in the lobby, from the official picture")] },
     { nama: n("2. Kenali jendela Doomsday", "2. Know the Doomsday window"),
       id: "Semuanya ada di satu jendela dengan empat tab. Di atasnya terlihat jumlah key, kemenangan, dan XP-mu.",
       en: "Everything is in one window with four tabs. The top shows your keys, wins and XP.",
       butir: {
-        id: ["Missions: misi pembuka dan resep Watchman of Doom.", "Doomsday Pass: hadiah dari XP, termasuk beberapa key.", "Boss Event: di sini hadiah Replicated Cannon, kata dua pemain.", "Doom Crate: tempat membuka crate, dan membuat key di bagian paling bawah."],
-        en: ["Missions: the unlock missions and the Watchman of Doom recipe.", "Doomsday Pass: rewards for XP, including some keys.", "Boss Event: this has the Replicated Cannon reward, say two players.", "Doom Crate: where you open crates and, at the very bottom, craft keys."],
-      },
-      foto: [g("doomsday-window", "Jendela Doomsday sesudah 190 kemenangan", "The Doomsday window after 190 wins")] },
+        id: ["Missions: misi pembuka dan kedua resep crafting.", "Doomsday Pass: hadiah dari XP, termasuk beberapa key.", "Boss Event: di sini hadiah Replicated Cannon, kata dua pemain.", "Material Crate: membuka crate bahan dan membuat key. Crate yang berisi unit sudah dihapus pada 1 Januari."],
+        en: ["Missions: the unlock missions and both crafting recipes.", "Doomsday Pass: rewards for XP, including some keys.", "Boss Event: this has the Replicated Cannon reward, say two players.", "Material Crate: opens material crates and crafts keys. The crate with units in it was removed on 1 January."],
+      } },
     { nama: n("Resep Watchman of Doom", "The Watchman of Doom recipe"),
       id: "Buat di Crafting di lobby. Satu akun bisa membuat maksimal 3.",
       en: "Craft him at Crafting in the lobby. One account can make up to 3.",
+      ikonButir: [[ik("Infected Scrap")], [ik("Doom Shard")], [ik("Reinforced Plate")], [ik("Astro Cannon")], [ik("Astro Sword")], [ik("Core Component")], [ik("DOOMBLADE")], [ik("Juggernaut Ultimate Titan TV Man")]],
       butir: {
-        id: ["150K Infected Scrap dan 7,5K Doom Shard", "150 Reinforced Plate, 50 Astro Cannon, 25 Astro Sword, dan 10 Core Component", "1 DOOMBLADE", "1 Juggernaut Ultimate Titan TV Man, yang habis terpakai"],
-        en: ["150K Infected Scrap and 7.5K Doom Shards", "150 Reinforced Plates, 50 Astro Cannons, 25 Astro Swords and 10 Core Components", "1 DOOMBLADE", "1 Juggernaut Ultimate Titan TV Man, which is used up"],
+        id: ["150K Infected Scrap", "7,5K Doom Shard", "150 Reinforced Plate", "50 Astro Cannon", "25 Astro Sword", "10 Core Component", "1 DOOMBLADE", "1 Juggernaut Ultimate Titan TV Man, yang habis terpakai"],
+        en: ["150K Infected Scrap", "7.5K Doom Shards", "150 Reinforced Plates", "50 Astro Cannons", "25 Astro Swords", "10 Core Components", "1 DOOMBLADE", "1 Juggernaut Ultimate Titan TV Man, which is used up"],
       },
       foto: [g("wod-recipe", "Resep lengkapnya. Angka kiri adalah yang sudah dimiliki pemain ini", "The full recipe. The left numbers are what this player already has")] },
-    { nama: n("Bahan dari kemenangan Doomsday", "Materials from Doomsday wins"),
-      id: "Hampir semua bahan jatuh sendiri selama kamu menang. Doom Shard dan Reinforced Plate biasanya selesai terakhir, jadi pantau dua itu.",
-      en: "Almost everything drops while you win. Doom Shards and Reinforced Plates are usually the last to fill up, so keep an eye on those two.",
+    { nama: n("Resep Juggernaut Ultimate Titan TV Man", "The Juggernaut Ultimate Titan TV Man recipe"),
+      id: "Unit ini adalah bahan untuk Watchman, dan punya resep sendiri. Seorang pemain bilang mencarinya lewat trade lebih mudah. Bandingkan dulu dengan bahan yang akan kamu habiskan:",
+      en: "This unit is an ingredient for the Watchman and has a recipe of his own. One player says trading for him is easier. Compare that with the materials you would spend:",
+      ikonButir: [[ik("Infected Scrap")], [ik("Doom Shard")], [ik("Reinforced Plate")], [ik("Astro Cannon")], [ik("Astro Sword")], [ik("Core Component")], [ik("Astro Cannon")], [ik("Ultimate Titan TV Man")]],
       butir: {
-        id: ["Doom Shard: biasanya 35 tiap menang. Layar hadiah lain menunjukkan 53, jadi jumlahnya bisa lebih besar.", "Reinforced Plate: sekitar 1 tiap pertandingan. Seorang pemain punya 119 sesudah 115 kemenangan.", "Infected Scrap: terkumpul paling cepat. Seorang pemain menyimpan lebih dari 500 ribu."],
-        en: ["Doom Shards: usually 35 per win. Another reward screen shows 53, so it can be more.", "Reinforced Plates: about 1 per match. One player had 119 after 115 wins.", "Infected Scrap: this piles up the fastest. One player holds more than 500 thousand."],
+        id: ["20K Infected Scrap", "1K Doom Shard", "50 Reinforced Plate", "10 Astro Cannon", "5 Astro Sword", "2 Core Component", "1 Replicated Empowered Cannon. Gambarnya sama dengan Astro Cannon, jadi baca namanya", "1 Ultimate Titan TV Man, yang habis terpakai"],
+        en: ["20K Infected Scrap", "1K Doom Shards", "50 Reinforced Plates", "10 Astro Cannons", "5 Astro Swords", "2 Core Components", "1 Replicated Empowered Cannon. It has the same picture as the Astro Cannon, so read the name", "1 Ultimate Titan TV Man, who is used up"],
       },
-      foto: [g("materials", "Bahan di inventory: baris atas Core Component, DOOMBLADE, dan Astro Key, baris bawah Reinforced Plate, Doom Shard, dan Infected Scrap", "Materials in the inventory: Core Component, DOOMBLADE and Astro Key in the top row, Reinforced Plate, Doom Shard and Infected Scrap in the bottom row"), g("win-35", "Hadiah satu kemenangan: 35 Doom Shard dan sebuah DOOMBLADE", "Rewards of one win: 35 Doom Shards and a DOOMBLADE"), g("win-53", "Kemenangan lain memberi 53 Doom Shard", "Another win paid 53 Doom Shards")] },
+      foto: [g("juggernaut-recipe", "Resep Juggernaut Ultimate Titan TV Man di menu Crafting", "The Juggernaut Ultimate Titan TV Man recipe in the Crafting menu")] },
+    { nama: n("Unit ditolak oleh crafting?", "Crafting refuses your unit?"),
+      id: "Lepas unitnya dari tim, buka kuncinya, dan jangan pakai unit yang sudah ditandatangani. Game-nya menulis bahwa unit seperti itu tidak bisa dipakai untuk crafting. Jangan pula memakai unit dupe: hasilnya ikut ditandai dupe dan tidak bisa di-trade, kata seorang pemain.",
+      en: "Take the unit off your team, unlock it, and don't use one that has been signed. The game says units like that can't be used for crafting. Don't use a duped unit either: the result is marked as duped too and can't be traded, says one player." },
+    { nama: n("Hadiah tiap kemenangan", "Rewards for every win"),
+      id: "Map-nya bernama Camerabase: Doomsday, di tab Endurance, dengan 64 wave di Hard. Yang pasti kamu dapat tiap menang: 3.500 coin, 1.000 gem, 5.000 XP, dan tiga bahan pertama di bawah.",
+      en: "The map is called Camerabase: Doomsday, in the Endurance tab, with 64 waves on Hard. Every win always pays 3,500 coins, 1,000 gems, 5,000 XP and the first three materials below.",
+      ikonButir: [[ik("Infected Scrap")], [ik("Doom Shard")], [ik("Reinforced Plate")], [ik("Astro Cannon")], [ik("Astro Sword")], [ik("Core Component")], [ik("DOOMBLADE")]],
+      butir: {
+        id: ["Infected Scrap: 1.100 sampai 1.500, selalu", "Doom Shard: 15 sampai 55, selalu", "Reinforced Plate: 1 sampai 2, selalu", "Astro Cannon: peluang 90%", "Astro Sword: peluang 20%", "Core Component: peluang 10%", "DOOMBLADE: peluang 0,5%. Ada juga meriam kedua dengan latar ungu, peluang 10%. Kemungkinan itu Replicated Empowered Cannon, tapi layarnya tidak menulis namanya"],
+        en: ["Infected Scrap: 1,100 to 1,500, always", "Doom Shards: 15 to 55, always", "Reinforced Plates: 1 to 2, always", "Astro Cannon: 90% chance", "Astro Sword: 20% chance", "Core Component: 10% chance", "DOOMBLADE: 0.5% chance. There is also a second cannon on a purple background at a 10% chance. It is probably the Replicated Empowered Cannon, but the screen does not name it"],
+      },
+      foto: [g("doomsday-rewards", "Hadiah dan peluangnya di layar pemilihan map. Ikon jam pasir adalah DOOMBLADE", "Rewards and odds on the map screen. The hourglass is the DOOMBLADE"), g("materials", "Bahan di inventory: baris atas Core Component, DOOMBLADE, dan Astro Key, baris bawah Reinforced Plate, Doom Shard, dan Infected Scrap", "Materials in the inventory: Core Component, DOOMBLADE and Astro Key in the top row, Reinforced Plate, Doom Shard and Infected Scrap in the bottom row")] },
     { nama: "DOOMBLADE",
       id: "Peluangnya 0,5% tiap menang, dan pasti dapat dalam 200 kemenangan. Jangan mengejarnya secara khusus. Kamu butuh kemenangan sebanyak itu juga untuk Doom Shard.",
       en: "The chance is 0.5% per win, and it is guaranteed within 200 wins. Don't chase it on its own. You need about that many wins for the Doom Shards anyway.",
@@ -161,50 +184,45 @@ const watchman = {
         en: ["One player got it on win 55.", "Another already had 2 by win 45."],
       } },
     { nama: n("Berapa kemenangan yang dibutuhkan?", "How many wins does it take?"),
-      id: "Siapkan sekitar 160 sampai 225 kemenangan untuk Watchman pertama. Itu rentang dari empat pemain.",
-      en: "Plan for about 160 to 225 wins for your first Watchman. That is the range four players give.",
+      id: "Siapkan sekitar 215 kemenangan untuk Watchman saja, atau 245 kalau kamu juga membuat Juggernaut sendiri. Ini hitungan kami dari tabel hadiah di atas, tanpa memakai key.",
+      en: "Plan for about 215 wins for the Watchman alone, or 245 if you craft the Juggernaut yourself too. This is our own calculation from the rewards above, without using any keys.",
+      ikonButir: [[ik("Doom Shard")], [ik("Astro Sword")], [ik("Infected Scrap")], [ik("Core Component")], [ik("Astro Cannon")]],
       butir: {
-        id: ["Doom Shard sendirian butuh sekitar 215 kemenangan, kalau tiap menang memberi 35. Ini hitungan kami.", "Key dari pass dan crate bahan bisa mengurangi jumlah ini.", "Kalau kamu juga membuat Juggernaut dan Replicated Cannon, seorang pemain menghitung 257 sampai 258 kemenangan.", "Dengan 7 menit per pertandingan, 215 kemenangan berarti sekitar 25 jam bermain."],
-        en: ["Doom Shards alone take about 215 wins if every win pays 35. This is our own calculation.", "Keys from the pass and the material crate can lower this number.", "If you also craft the Juggernaut and the Replicated Cannon, one player calculates 257 to 258 wins.", "At 7 minutes per match, 215 wins means about 25 hours of play."],
+        id: ["Doom Shard selalu yang paling lama: 8.500 untuk kedua unit, rata-rata 35 tiap menang. Seorang pemain malah cuma mendapat 6.000 dari 200 kemenangan.", "Astro Sword: sekitar 150 kemenangan untuk 30 buah.", "Infected Scrap: sekitar 130 kemenangan untuk 170.000.", "Core Component: sekitar 120 kemenangan untuk 12 buah.", "Astro Cannon: sekitar 67 kemenangan untuk 60 buah. Sisanya tidak terpakai."],
+        en: ["Doom Shards always take the longest: 8,500 for both units, at an average of 35 per win. One player even got only 6,000 from 200 wins.", "Astro Swords: about 150 wins for 30.", "Infected Scrap: about 130 wins for 170,000.", "Core Components: about 120 wins for 12.", "Astro Cannons: about 67 wins for 60. The rest stays unused."],
       } },
-    { nama: n("Key dan crate bahan", "Keys and the material crate"),
-      id: "Ini cara mempercepat Doom Shard. Kumpulkan 150 Reinforced Plate untuk resepnya dulu. Sesudah itu, plate yang lebih baru dijadikan key.",
-      en: "This is how you speed up Doom Shards. Collect the 150 Reinforced Plates for the recipe first. Only turn what is left over into keys.",
+    { nama: n("Key dan Material Crate", "Keys and the Material Crate"),
+      id: "Ini cara mempercepat Doom Shard. Satu crate memakai 1 key, dan kamu bisa membuka 1, 3, atau 9 sekaligus. Rata-rata satu key menghasilkan 3 Doom Shard menurut hitungan kami.",
+      en: "This is how you speed up Doom Shards. One crate takes 1 key, and you can open 1, 3 or 9 at once. On average a key gives you 3 Doom Shards by our calculation.",
       langkah: {
-        id: ["Buka tab Doom Crate dan gulir ke paling bawah. Di sana key dibuat dari Reinforced Plate dan gem.", "Pilih resep key terbesar kalau mampu. Seorang pemain menyebut 150 plate ditambah gem menghasilkan lebih dari 350 key.", "Buka crate bahan, bukan crate unit. Seorang pemain membuka hampir 300 crate unit dan tidak mendapat apa pun yang ia simpan.", "Dari lebih dari 150 key, seorang pemain mendapat 600 Doom Shard."],
-        en: ["Open the Doom Crate tab and scroll to the bottom. Keys are crafted there from Reinforced Plates and gems.", "Choose the biggest key recipe if you can afford it. One player says 150 plates plus gems make over 350 keys.", "Open the material crate, not the unit crate. One player opened nearly 300 unit crates and got nothing worth keeping.", "From more than 150 keys, one player got 600 Doom Shards."],
+        id: ["Kumpulkan Reinforced Plate untuk resepnya dulu: 150 untuk Watchman, 50 lagi untuk Juggernaut.", "Buka tab Material Crate dan tekan Craft Keys. Key dibuat dari Reinforced Plate dan gem.", "Pakai hanya plate yang lebih untuk key. Resep key terbesar paling hemat, kata seorang pemain: 150 plate ditambah gem menghasilkan lebih dari 350 key."],
+        en: ["Collect the Reinforced Plates for the recipes first: 150 for the Watchman, 50 more for the Juggernaut.", "Open the Material Crate tab and press Craft Keys. Keys are made from Reinforced Plates and gems.", "Only turn spare plates into keys. The biggest key recipe is the best deal, says one player: 150 plates plus gems make over 350 keys."],
       },
-      foto: [g("crate-material", "Sembilan hasil crate bahan: Doom Shard x10, Infected Scrap x150, dan satu Astro Sword", "Nine material crate results: Doom Shard x10, Infected Scrap x150 and one Astro Sword")] },
-    { nama: "Juggernaut Ultimate Titan TV Man",
-      id: "Bahan ini adalah unit utuh. Kamu bisa membuatnya sendiri atau mencarinya lewat trade, dan seorang pemain bilang trade lebih mudah.",
-      en: "This ingredient is a complete unit. You can craft him yourself or trade for him, and one player says trading is easier.",
-      butir: {
-        id: ["Membuatnya memakan sekitar 20K Infected Scrap lagi, kata seorang pemain.", "Kamu juga butuh satu Replicated Cannon dari hadiah Boss Event.", "Jangan pasang ke tim, kunci, atau tanda tangani unit ini. Unit seperti itu ditolak oleh crafting.", "Daftar lengkap bahannya terlihat di menu Crafting."],
-        en: ["Crafting him takes about 20K more Infected Scrap, says one player.", "You also need one Replicated Cannon from the Boss Event rewards.", "Don't equip, lock or sign this unit. Crafting refuses units like that.", "The full list of ingredients is shown in the Crafting menu."],
-      } },
+      foto: [g("material-crate", "Peluang Material Crate: 30% untuk 10 Doom Shard, 50% untuk 150 Infected Scrap", "Material Crate odds: 30% for 10 Doom Shards, 50% for 150 Infected Scrap")] },
     { nama: n("Tim untuk Doomsday", "A team for Doomsday"), kelas: "units",
-      id: "Doomsday berisi 64 wave, kata seorang pemain. Bawa unit splash untuk gerombolan, satu unit kuat untuk boss, dan satu farm.",
-      en: "Doomsday has 64 waves, says one player. Bring splash units for the crowds, one strong unit for the boss and one farm.",
+      id: "Siapkan tim yang lebih kuat daripada di Desember. Beberapa pemain bilang map ini lebih sulit sejak 1 Januari, karena unit populer dilemahkan.",
+      en: "Bring a stronger team than you needed in December. Several players say the map is harder since 1 January, because popular units were weakened.",
+      pajang: [ik("King Scientist Clockman"), ik("Chief Scientist Cameraman"), ik("Samurai Cameraman")],
       butir: {
-        id: ["Hemat: Frozen Cameraman dan satu farm. Seorang pemain bilang dua itu sudah cukup.", "Damage utama: Astro Upgraded Titan Speakerman dengan Prime III.", "Boss: Astro Upgraded Titan Cameraman, yang menghabisinya dalam sekejap menurut seorang pemain.", "Contoh di gambar menyelesaikan satu pertandingan dalam 7 menit. Unit ketiganya Sinister Clockman seharga $75 ribu, jadi farm-nya sangat penting."],
-        en: ["Budget: Frozen Cameraman and one farm. One player says those two are enough.", "Main damage: Astro Upgraded Titan Speakerman with Prime III.", "Boss: Astro Upgraded Titan Cameraman, who finishes it in an instant according to one player.", "The team in the picture clears a match in 7 minutes. Its third unit is a $75 thousand Sinister Clockman, so the farm matters a lot."],
+        id: ["Tim di gambar pertama menang dalam 6 menit 44 detik: King Scientist, Chief Scientist, Santa Meddyson, Sinister Clockman, dan Samurai Cameraman. Jadi dua farm, satu pendukung yang mempercepat pertandingan, dan dua unit damage.", "Damage utama: Astro Prototype Titan Speakerman dengan Prime III. Sekarang hanya 1 yang bisa dipasang, jadi bawa satu unit damage lain.", "Boss: Astro Upgraded Titan Cameraman. Ia kebal stun dan ability-nya membidik boss.", "Hemat: Samurai Cameraman atau Icethrower di awal, lalu Upgraded Cinema Titan. Frozen Cameraman sendirian tidak cukup lagi."],
+        en: ["The team in the first picture won in 6 minutes 44 seconds: King Scientist, Chief Scientist, Santa Meddyson, Sinister Clockman and Samurai Cameraman. So two farms, one support unit that speeds up the match, and two damage units.", "Main damage: Astro Prototype Titan Speakerman with Prime III. You can only place 1 now, so bring a second damage unit.", "Boss: Astro Upgraded Titan Cameraman. He can't be stunned and his ability targets the boss.", "Budget: Samurai Cameraman or Icethrower at the start, then Upgraded Cinema Titan. Frozen Cameraman alone is no longer enough."],
       },
-      foto: [g("wod-team", "Tim yang menyelesaikan Doomsday dalam 7 menit, dengan Reindeer Speakerman sebagai farm", "A team that clears Doomsday in 7 minutes, with Reindeer Speakerman as its farm")] },
+      foto: [g("endurance-win", "Kemenangan sesudah patch: 64 wave dalam 6 menit 44 detik", "A win after the patch: 64 waves in 6 minutes 44 seconds"), g("wod-team", "Tim dari Desember yang butuh 7 menit, dengan harga pasang waktu itu", "A team from December that needed 7 minutes, with the prices of that time")] },
     { nama: n("Menyelesaikan lebih cepat", "Clearing it faster"),
       id: "Kamu akan mengulang mode ini ratusan kali, jadi tiap menit yang dihemat berarti.",
       en: "You will repeat this mode hundreds of times, so every minute you save counts.",
       butir: {
-        id: ["Main berempat dengan Auto Skip dan kecepatan 2,5x (pass 2x ditambah Santa Meddyson). Tim seperti itu selesai dalam 5 sampai 6 menit, kata seorang pemain.", "Tim biasa butuh sekitar 7 sampai 10 menit, dan tim lemah lebih dari 30.", "Satu Santa Meddyson di tim mempercepat pertandingan untuk semua.", "Ganti unit yang lambat. Seorang pemain memangkas 10 menit hanya dengan mengganti satu unit."],
-        en: ["Play as four with Auto Skip and 2.5x speed (the 2x pass plus Santa Meddyson). A team like that finishes in 5 to 6 minutes, says one player.", "Most teams need about 7 to 10 minutes, and weak ones more than 30.", "One Santa Meddyson in the team speeds up the match for everyone.", "Replace slow units. One player saved 10 minutes by swapping a single unit."],
+        id: ["Tim kuat sekarang butuh sekitar 6,5 sampai 8 menit.", "Nyalakan Auto Skip, dan x2 Speed yang terbuka sesudah 25 kemenangan.", "Satu Santa Meddyson di tim menambah 0,5x kecepatan untuk semua.", "Nyalakan AUTO di sebelah Replay dan di ability farm-mu, supaya kamu tidak perlu menekan apa pun di antara pertandingan.", "Ganti unit yang lambat. Seorang pemain memangkas 10 menit hanya dengan mengganti satu unit."],
+        en: ["Strong teams now need about 6.5 to 8 minutes.", "Turn on Auto Skip, and x2 Speed, which unlocks after 25 wins.", "One Santa Meddyson in the team adds 0.5x speed for everyone.", "Turn on AUTO next to Replay and on your farm abilities, so you don't have to press anything between matches.", "Replace slow units. One player saved 10 minutes by swapping a single unit."],
       } },
     { nama: n("Statistik Watchman of Doom", "Watchman of Doom's stats"),
-      id: "Saat dipasang DPS-nya cuma 6.000. Kekuatannya datang dari upgrade, sampai 245K DPS dan 490K damage sekali serang.",
-      en: "He only has 6,000 DPS when placed. His strength comes from upgrades, up to 245K DPS and 490K damage per attack.",
+      id: "Saat dipasang DPS-nya cuma 6.125, dan harganya $10.000. Kekuatannya datang dari upgrade, sampai 250K DPS dan 500K damage sekali serang.",
+      en: "He only has 6,125 DPS when placed, for $10,000. His strength comes from upgrades, up to 250K DPS and 500K damage per attack.",
       butir: {
-        id: ["Satu serangan tiap 2,0 detik, dengan range 54 sampai 80.", "Doom Cannon menembak sampai ujung range-nya.", "Core Beam terbuka di level 2. Damage-nya dibagi rata dengan meriam, dan beam-nya memberi stun dalam 60% range. Pasang dekat jalur supaya stun-nya kena."],
-        en: ["One attack every 2.0 seconds, with range 54 to 80.", "Doom Cannon fires up to the edge of his range.", "Core Beam unlocks at level 2. It shares the damage evenly with the cannon and stuns within 60% of the range. Place him near the path so the stun reaches."],
+        id: ["Satu serangan tiap 2,0 detik, dengan range 54 sampai 80.", "Doom Cannon menembak sampai ujung range-nya. Ia kebal stun selama pedangnya tidak sedang terbang.", "Core Beam terbuka di level 2. Damage-nya dibagi rata dengan meriam, dan beam-nya memberi stun dalam 60% range. Pasang dekat jalur supaya stun-nya kena."],
+        en: ["One attack every 2.0 seconds, with range 54 to 80.", "Doom Cannon fires up to the edge of his range. He ignores stuns unless his blades are in flight.", "Core Beam unlocks at level 2. It shares the damage evenly with the cannon and stuns within 60% of the range. Place him near the path so the stun reaches."],
       },
-      foto: [g("wod-stats", "Stat dan passive Watchman of Doom", "Watchman of Doom's stats and passives")] },
+      foto: [g("wod-stats", "Stat Watchman of Doom sesudah 1 Januari", "Watchman of Doom's stats since 1 January")] },
     { nama: n("Memakai ability-nya", "Using his abilities"),
       id: "Doomblade dan Floating Astro TVs berbagi cooldown, jadi kamu hanya bisa memakai salah satu. Pilih menurut situasinya.",
       en: "Doomblade and Floating Astro TVs share a cooldown, so you can only use one of them at a time. Choose by the situation.",
@@ -214,8 +232,8 @@ const watchman = {
       },
       foto: [g("wod-abilities", "Empat ability aktifnya", "His four active abilities")] },
     { nama: n("Berapa Watchman yang perlu dibuat?", "How many Watchmen should you craft?"),
-      id: "Satu sudah cukup untuk bermain. Di pertandingan, tiga pemain melaporkan hanya 1 Watchman yang bisa dipasang untuk seluruh tim. Seorang pemain menduga itu bug, dan developer belum menjelaskannya. Yang kedua dan ketiga hanya berguna untuk koleksi atau trade.",
-      en: "One is enough for playing. In matches, three players report that only 1 Watchman can be placed for the whole team. One player thinks it is a bug, and the developer has not explained it. A second or third one only helps for collecting or trading." },
+      id: "Satu sudah cukup untuk bermain. Di pertandingan hanya 1 Watchman yang bisa dipasang untuk seluruh tim, menurut beberapa pemain sebelum dan sesudah patch. Sepakati dulu siapa yang membawanya. Yang kedua dan ketiga hanya berguna untuk koleksi atau trade.",
+      en: "One is enough for playing. In a match only 1 Watchman can be placed for the whole team, according to several players before and after the patch. Agree on who brings him. A second or third one only helps for collecting or trading." },
     { nama: n("Crafting lain: G-Toilet 5.0 dan Executioner", "Other crafting: G-Toilet 5.0 and Executioner"),
       id: "Keduanya memakai bahan sendiri, bukan bahan Doomsday.",
       en: "Both use their own materials, not the ones from Doomsday.",
@@ -229,13 +247,17 @@ const watchman = {
 const trading = {
   judul: n("Trading, tag, dan cara menghindari kerugian", "Trading, tags and how not to lose out"),
   ket: n(
-    "Dari pengumuman resmi sampai 31 Desember 2026 dan pengalaman pemain. Angka nilai tidak ditulis, karena daftar resminya ditunda.",
-    "From official posts up to 31 December 2026 and players' experience. No value numbers, because the official list has been postponed.",
+    "Dari pengumuman resmi sampai 2 Januari 2027 dan pengalaman pemain. Angka nilai tidak ditulis, karena daftar resminya ditunda.",
+    "From official posts up to 2 January 2027 and players' experience. No value numbers, because the official list has been postponed.",
   ),
   baris: [
     { nama: n("Tempat trading", "Where to trade"),
       id: "Buka Trading Plaza. Pemain memajang unit di booth, dan kamu bisa menawar dari sana. Trade berakhir dengan jendela Trade Offer, tempat kedua pihak melihat isi tawaran.",
-      en: "Go to the Trading Plaza. Players display units at booths, and you can make an offer there. A trade ends in the Trade Offer window, where both sides see what is on the table." },
+      en: "Go to the Trading Plaza. Players display units at booths, and you can make an offer there. A trade ends in the Trade Offer window, where both sides see what is on the table.",
+      butir: {
+        id: ["Satu trade memuat sampai 25 unit, kata seorang pemain.", "Unit yang sedang dipakai di tim atau dipajang di booth tidak bisa ditawarkan. Lepas dulu kalau muncul pesan error.", "Sejak 1 Januari ada tombol untuk langsung mengunjungi booth, dan booth premium berbayar di tengah plaza. Kamu tidak butuh yang premium untuk trading."],
+        en: ["One trade holds up to 25 units, says one player.", "Units on your team or on display at a booth can't be offered. Take them off first if you get an error.", "Since 1 January there is a button to visit a booth directly, and paid premium booths in the middle of the plaza. You don't need a premium one to trade."],
+      } },
     { nama: n("Cek ini sebelum menekan Accept", "Check this before you press Accept"),
       id: "Lakukan setiap kali, juga untuk trade kecil. Trade yang sudah diterima tidak bisa kamu tarik kembali sendiri.",
       en: "Do it every time, even for small trades. You can't take back an accepted trade on your own.",
@@ -279,21 +301,19 @@ const trading = {
     { nama: n("Tanda tangan", "Signatures"),
       id: "Unit bisa ditandatangani lewat tombol Sign. Menurut seorang pemain, hampir tidak ada permintaan tambahan untuk itu. Ingat juga bahwa unit bertanda tangan tidak bisa dipakai untuk crafting.",
       en: "Units can be signed with the Sign button. According to one player there is hardly any extra demand for that. Also remember that signed units can't be used for crafting." },
-    // UBAH: daftar nilai resmi terbit sesudah penyeimbangan ulang.
     { nama: n("Belum ada daftar nilai resmi", "There is no official value list yet"),
-      id: "Developer menunda daftar nilai sampai semua unit selesai diseimbangkan. Daftar yang beredar sekarang tidak resmi, jadi jangan jadikan satu-satunya alasan untuk menerima tawaran.",
-      en: "The developer postponed the value list until every unit has been rebalanced. Lists going around now are unofficial, so don't let one be your only reason to accept.",
+      id: "Developer menunda daftar nilai sampai semua unit selesai diseimbangkan, dan itu belum selesai. Daftar yang beredar sekarang tidak resmi, jadi jangan jadikan satu-satunya alasan untuk menerima tawaran.",
+      en: "The developer postponed the value list until every unit has been rebalanced, and that work is not finished. Lists going around now are unofficial, so don't let one be your only reason to accept.",
       butir: {
         id: ["Tanyakan pendapat beberapa pemain, bukan hanya si penawar.", "Lihat permintaannya juga. Astro Duchess langka, tapi banyak pemain tidak menginginkannya."],
         en: ["Ask several players, not only the one making the offer.", "Look at demand as well. Astro Duchess is rare, but many players don't want her."],
       } },
-    // UBAH: penyeimbangan ulang.
-    { nama: n("Unit yang nilainya bisa jatuh", "Units that may lose value"),
-      id: "Tahan dulu trade besar menjelang penyeimbangan ulang. Unit yang kuat hari ini bisa dilemahkan.",
-      en: "Hold off on big trades until the rebalance. A unit that is strong today may be weakened.",
+    { nama: n("Patch bisa menjatuhkan nilai unit", "A patch can sink a unit's value"), kelas: "units",
+      id: "Tunda trade besar sampai sesudah Clockwork 2 pada 16 Januari. Seorang anggota tim balancing menulis bahwa patch berikutnya mengubah lebih dari 40 unit, sebagian besar dinaikkan.",
+      en: "Hold off on big trades until after Clockwork 2 on 16 January. A member of the balancing team wrote that the next patch changes more than 40 units, mostly buffs.",
       butir: {
-        id: ["Pemain paling sering menduga Frozen Cameraman dan 2025 Firework Master Cameraman akan dilemahkan. Itu dugaan, bukan pengumuman.", "Legendary lama turun nilainya sesudah bisa didapat dari area AFK, kata beberapa pemain.", "Unit event bisa kembali dijual, seperti Glacier Titan TV Man pada 25 Desember."],
-        en: ["Players most often expect Frozen Cameraman and 2025 Firework Master Cameraman to be weakened. That is a guess, not an announcement.", "Old Legendaries lost value once they came to the AFK area, say several players.", "Event units can return to the shop, as Glacier Titan TV Man did on 25 December."],
+        id: ["Contoh dari 1 Januari: Frozen Cameraman dan 2025 Firework Master Cameraman dilemahkan. Seorang pemain menulis bahwa permintaan untuk unit Firework itu langsung hilang.", "Patch juga bisa dibatalkan sebagian. Kurang dari tiga jam kemudian, 0.2 menaikkan lagi lima unit.", "Legendary lama turun nilainya sesudah bisa didapat dari area AFK, kata beberapa pemain.", "Unit event bisa kembali dijual, seperti Glacier Titan TV Man pada 25 Desember."],
+        en: ["An example from 1 January: Frozen Cameraman and 2025 Firework Master Cameraman were weakened. One player wrote that demand for the Firework unit was gone right away.", "Patches can be partly undone too. Less than three hours later, 0.2 raised five units again.", "Old Legendaries lost value once they came to the AFK area, say several players.", "Event units can return to the shop, as Glacier Titan TV Man did on 25 December."],
       } },
     { nama: "King Clockman",
       id: "Hati-hati dengan unit ini. Pada 6 Januari 2026 developer menulis bahwa 99% King Clockman di plaza adalah dupe, dan sempat mempertimbangkan menghapus semuanya.",
@@ -302,8 +322,8 @@ const trading = {
       id: "Tolak tawaran gamepass, gift, atau barang dari game lain sebagai bayaran. Itu disebut cross trading. Pada 2 Januari 2026 developer menulis bahwa 200 pelaku cross trading dan penipu sudah di-ban.",
       en: "Refuse gamepasses, gifts or items from another game as payment. That is called cross trading. On 2 January 2026 the developer wrote that 200 cross traders and scammers had been banned.",
       butir: {
-        id: ["Pihak kedua bisa pergi sesudah kamu mengirim, dan game tidak bisa mengembalikan apa pun.", "Jangan buka link dari penawar, termasuk link server privat yang dikirim lewat chat."],
-        en: ["The other side can leave after you send your part, and the game can't give anything back.", "Don't open links from the other trader, private server links in chat included."],
+        id: ["Pihak kedua bisa pergi sesudah kamu mengirim, dan game tidak bisa mengembalikan apa pun.", "Jangan buka link dari penawar, termasuk link server privat yang dikirim lewat chat.", "Developer menulis bahwa trading gamepass di dalam game datang di update berikutnya. Sampai saat itu, tawaran seperti ini tetap berisiko."],
+        en: ["The other side can leave after you send your part, and the game can't give anything back.", "Don't open links from the other trader, private server links in chat included.", "The developer wrote that in-game gamepass trading comes with the next update. Until then, offers like this stay risky."],
       } },
     { nama: n("Melaporkan penipu", "Reporting a scammer"),
       id: "Discord resminya menerima laporan penipu dan penjual unit dupe. Kirim bukti, username, dan alasan laporannya. Karena itu, screenshot tiap trade besar.",
@@ -319,6 +339,17 @@ const trading = {
 };
 
 export const topik = [
+  { ...halaman("new-year", "New Year Event", tahunBaru, {
+    judul: n("Event Tahun Baru Skibidi Tower Defense", "Skibidi Tower Defense New Year Event"),
+    topik: n("Fireworks, Crate & Firecracker Cameraman", "Fireworks, Crate & Firecracker Cameraman"),
+    kartu: n("Cari Fireworks, isi crate, dan resep Firecracker", "Earn Fireworks, crate odds, Firecracker recipe"),
+    ringkas: n(
+      "Event Tahun Baru Skibidi Tower Defense: cara mendapat Fireworks, peluang New Year Crate, dan resep Firecracker Cameraman.",
+      "The Skibidi Tower Defense New Year event: how to get Fireworks, New Year Crate odds and the Firecracker Cameraman recipe.",
+    ),
+    utama: { posisi: 30, id: "Gambar resmi Firecracker Cameraman di antara petasan", en: "Official art of Firecracker Cameraman surrounded by firecrackers" },
+    fakta: [[n("Harga satu crate", "Cost per crate"), n("500 Fireworks", "500 Fireworks")], [n("Mode terbaik", "Best mode"), n("Endurance Brutal", "Endurance Brutal")], [n("Berakhir", "Ends"), n("8 Januari, 18:00 UTC", "8 January, 18:00 UTC")]],
+  }), selesai: "2027-01-08T18:00:28Z" },
   halaman("beginner", "Beginner & Modes", beginner, {
     judul: n("Panduan Pemula Skibidi Tower Defense", "Skibidi Tower Defense Beginner Guide"),
     topik: n("Unit Awal, Farm & Semua Mode", "First Units, Farms & Every Mode"),
@@ -335,11 +366,11 @@ export const topik = [
     topik: n("Statistik, Ability & Farm", "Stats, Abilities & Farms"),
     kartu: n("DPS, range, ability, dan peran unit terkuat", "DPS, range, abilities and roles of the top units"),
     ringkas: n(
-      "Statistik dan ability unit Skibidi Tower Defense dari layar di dalam game, unit farm terbaik, booster, dan singkatannya.",
-      "Skibidi Tower Defense unit stats and abilities from in-game screens, plus the best farm units, boosters and nicknames.",
+      "Unit terbaik Skibidi Tower Defense sesudah patch Januari: statistik, ability, farm, booster, dan unit untuk tiap tugas.",
+      "The best Skibidi Tower Defense units after the January patch: stats, abilities, farms, boosters and a unit for every job.",
     ),
     utama: { posisi: 20, id: "Gambar resmi unit clockman emas dengan jarum jam di punggungnya", en: "Official art of a golden clockman unit with clock hands on its back" },
-    fakta: [[n("Unit di index", "Units in the index"), n("285", "285")], [n("DPS tertinggi di sini", "Highest DPS here"), n("Sinister Clockman, 400K", "Sinister Clockman, 400K")], [n("Farm favorit", "Favourite farm"), n("Reindeer Speakerman", "Reindeer Speakerman")]],
+    fakta: [[n("Unit di index", "Units in the index"), n("285", "285")], [n("DPS tertinggi di sini", "Highest DPS here"), n("Sinister Clockman, 400K", "Sinister Clockman, 400K")], [n("Farm favorit", "Favourite farm"), n("Scrooge Clockman", "Scrooge Clockman")]],
   }),
   halaman("traits", "Traits", traits, {
     judul: n("Trait Terbaik Skibidi Tower Defense", "Best Traits in Skibidi Tower Defense"),
@@ -357,11 +388,11 @@ export const topik = [
     topik: n("Skibidi Tower Defense Doomsday & Crafting", "Skibidi Tower Defense Doomsday & Crafting"),
     kartu: n("Buka Doomsday, resep, key, dan crate bahan", "Unlock Doomsday, the recipe, keys and crates"),
     ringkas: n(
-      "Resep lengkap Watchman of Doom di Skibidi Tower Defense, cara membuka Doomsday, jumlah kemenangan, dan tim tercepat.",
-      "The full Watchman of Doom recipe in Skibidi Tower Defense, how to unlock Doomsday, the wins you need and the fastest teams.",
+      "Resep Watchman of Doom dan Juggernaut di Skibidi Tower Defense, hadiah Doomsday, peluang crate, dan tim tercepat.",
+      "The Watchman of Doom and Juggernaut recipes in Skibidi Tower Defense, Doomsday rewards, crate odds and the fastest teams.",
     ),
     utama: { posisi: 25, id: "Gambar resmi Watchman of Doom di antara dua titan merah", en: "Official art of Watchman of Doom between two red titans" },
-    fakta: [[n("Batas per akun", "Limit per account"), n("3", "3")], [n("Kemenangan yang dibutuhkan", "Wins needed"), n("sekitar 160 sampai 225", "about 160 to 225")], [n("DOOMBLADE", "DOOMBLADE"), n("0,5%, pasti dalam 200", "0.5%, guaranteed in 200")]],
+    fakta: [[n("Batas per akun", "Limit per account"), n("3", "3")], [n("Kemenangan yang dibutuhkan", "Wins needed"), n("sekitar 215 sampai 245", "about 215 to 245")], [n("DOOMBLADE", "DOOMBLADE"), n("0,5%, pasti dalam 200", "0.5%, guaranteed in 200")]],
   }),
   halaman("trading", "Trading", trading, {
     judul: n("Panduan Trading Skibidi Tower Defense", "Skibidi Tower Defense Trading Guide"),

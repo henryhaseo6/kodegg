@@ -1457,12 +1457,13 @@ test("Skibidi Tower Defense: 14 kode resmi tercatat, superbased dan CHRISTMAS202
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
   const id = "skibidi-tower-defense", c = catatanGame(id), manual = pesanManual().filter((p) => p.game === id), kode = manual.flatMap((p) => p.kode);
   assert.equal(kode.length, 14);
-  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), kode.map((k) => k.code).sort());
+  const dariBot = ["SORRYFORDELAY", "HAPPY2027", "SORRYFORTHENERFS", "CLOCKWORK2"]; // HERBERT'S VISION 0.2, dibaca bot dari #sub-news
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...kode.map((k) => k.code), ...dariBot].sort());
   const aktif = Object.fromEntries((kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-25T12:00:00Z"), manual }).aktif.get(id) ?? []).map((k) => [k.code, k.reward]));
   assert.equal(aktif.superbased, "1000 Snowflakes");
   assert.equal(aktif.CHRISTMAS2026, "1,000 Snowflakes");
   for (const e of c.ejaan) assert.ok(e.kode in aktif, e.kode);
-  const unit = c.tabel[0], potret = unit.data.en.map((r) => unit.ikon.url(r[0])).filter(Boolean);
+  const unit = c.tabel.find((t) => t.judul.en === "Units and where they came from"), potret = unit.data.en.map((r) => unit.ikon.url(r[0])).filter(Boolean);
   assert.equal(potret.length, 43);
   assert.equal(new Set(potret).size, 43);
   for (const b of potret) assert.ok(existsSync(new URL(`../public${b}`, import.meta.url)), b);
@@ -1473,9 +1474,15 @@ test("Skibidi Tower Defense: 14 kode resmi tercatat, superbased dan CHRISTMAS202
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
-test("Skibidi Tower Defense: lima halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama di dua bahasa", async () => {
+test("Skibidi Tower Defense: enam halaman topik, tiap gambar dan ikon dipakai dan ukurannya benar, angkanya sama di dua bahasa", async () => {
   const { gambarTopik } = await import("../src/catatan/skibidi-td-topik.mjs"), sharp = (await import("sharp")).default, c = catatanGame("skibidi-tower-defense");
-  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["beginner", "units", "traits", "watchman-of-doom", "trading"]);
+  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["new-year", "beginner", "units", "traits", "watchman-of-doom", "trading"]);
+  assert.equal(c.angka.find((a) => a.kelas?.slug === "new-year").selesai, "2027-01-08T18:00:28Z");
+  const { existsSync, readdirSync } = await import("node:fs"), baris = c.angka.flatMap((a) => a.baris), patch = c.tabel[0];
+  const ikon = [...baris.flatMap((b) => [...(b.pajang ?? []), ...(b.ikonButir ?? []).flat()]).map((x) => x.src), ...patch.data.en.map((r) => patch.ikon.url(r[0]))];
+  for (const x of ikon) assert.ok(existsSync(new URL(`../public${x}`, import.meta.url)), x);
+  assert.deepEqual([...new Set(ikon.filter((x) => x.includes("/ikon/")).map((x) => x.split("/").at(-1)))].sort(), readdirSync(new URL("../public/assets/catatan/skibidi-tower-defense/ikon/", import.meta.url)).filter((x) => x.endsWith(".webp")).sort());
+  for (const b of baris) if (b.ikonButir) assert.equal(b.ikonButir.length, b.butir.en.length, b.nama.en ?? b.nama);
   for (const a of c.angka) if (a.kelas) assert.equal(typeof a.kelas.nama, "string", a.kelas.slug); // dipakai langsung di jejak halaman dan daftar panduan
   const foto = c.angka.flatMap((a) => a.baris).flatMap((b) => b.foto ?? []);
   assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), [...gambarTopik].sort());
